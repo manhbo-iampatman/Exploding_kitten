@@ -1,0 +1,17 @@
+# Dependencies & production bundle
+node_modules/
+dist/
+
+# Logs & OS metadata
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+
+# Local environment files (keep synced 3D/2D/Audio assets in public/assets/ tracked!)
+.env
+.env.local
+.env.*.local
+!public/assets/

@@ -1,0 +1,19 @@
+{
+  "name": "Mèo Nổ 2 — Chơi Online 3D",
+  "short_name": "Mèo Nổ 2",
+  "lang": "vi",
+  "description": "Game bài Mèo Nổ 2 3D trực tuyến nhiều người chơi trên iPhone, Android và Máy tính",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1a0b12",
+  "theme_color": "#e83828",
+  "icons": [
+    {
+      "src": "/assets/avatars/OutfitPickerOptionGameNightCat.png",
+      "sizes": "280x280",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
